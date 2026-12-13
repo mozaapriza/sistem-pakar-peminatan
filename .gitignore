@@ -1,2 +1,17 @@
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+
+# Environment variables (rahasia)
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Build dan cache
+.DS_Store
