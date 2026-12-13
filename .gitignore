@@ -1,21 +1,21 @@
+
 # Python
 __pycache__/
-*.py[cod]
-*$py.class
+*.pyc
+*.pyo
+*.pyd
 .venv/
 venv/
-ENV/
 
-# Environment & Secrets
+# Environment variables (rahasia)
 .env
-backend/.env
-frontend/.env
+.env.*
+!.env.example
 
-# Node / Frontend
+# Frontend
 node_modules/
-frontend/dist/
+dist/
 
-# IDE / OS
-.vscode/
+# Build dan cache
 .DS_Store
-Thumbs.db
+*.log
