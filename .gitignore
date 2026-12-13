@@ -1,6 +1,9 @@
+
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 .venv/
 venv/
 
@@ -15,3 +18,4 @@ dist/
 
 # Build dan cache
 .DS_Store
+*.log
