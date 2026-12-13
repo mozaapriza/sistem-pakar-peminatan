@@ -16,6 +16,9 @@ venv/
 node_modules/
 dist/
 
-# Build dan cache
+# IDE / OS / Build & Cache
+.vscode/
+.vercel/
 .DS_Store
+Thumbs.db
 *.log
