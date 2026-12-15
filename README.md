@@ -70,3 +70,6 @@ npm run dev
 ```
 
 Frontend berjalan di `http://localhost:5173` dan sudah diizinkan melalui CORS di `backend/main.py`.
+
+## Link Video
+https://youtu.be/iLoPHuASeik?si=GZjz2RJmkNHZ4CEB
